@@ -1,0 +1,152 @@
+:root {
+  --navy: #1c2541;
+  --navy-light: #2c3a63;
+  --gold: #e0a458;
+  --bg: #f6f4f0;
+  --card-bg: #ffffff;
+  --text: #1a1a1a;
+  --muted: #6b7280;
+  --border: #e5e1d8;
+  --radius: 10px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+h1, h2 {
+  font-family: "Lora", serif;
+  margin: 0;
+}
+
+.topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 24px 32px;
+  background: var(--navy);
+  color: #fff;
+}
+
+.brand { display: flex; align-items: center; gap: 14px; }
+
+.brand-mark {
+  width: 42px; height: 42px;
+  border-radius: 8px;
+  background: var(--gold);
+  color: var(--navy);
+  font-family: "Lora", serif;
+  font-weight: 600;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+
+.brand h1 { font-size: 1.3rem; }
+.brand p { margin: 2px 0 0; font-size: 0.85rem; color: #cfd3e0; }
+
+.search {
+  padding: 10px 14px;
+  border-radius: var(--radius);
+  border: none;
+  min-width: 260px;
+  font-size: 0.9rem;
+}
+
+.day-tabs {
+  display: flex;
+  gap: 8px;
+  padding: 16px 32px 0;
+  overflow-x: auto;
+}
+
+.day-tab {
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--card-bg);
+  color: var(--muted);
+  font-size: 0.85rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.day-tab.active {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: #fff;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+  padding: 24px 32px 48px;
+}
+
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px;
+}
+
+.card h2 { font-size: 1.05rem; }
+.card .prodi { margin: 2px 0 6px; font-size: 0.82rem; color: var(--muted); }
+.card .lokasi { margin: 0 0 14px; font-size: 0.85rem; color: var(--text); }
+
+.status-chip {
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.status-chip.mengajar {
+  background: #fdf0da;
+  border: 1px solid #f1d49a;
+  color: #8a5a00;
+}
+
+.status-chip.di-ruangan {
+  background: #e7f5ec;
+  border: 1px solid #b9e3c6;
+  color: #1e7a42;
+}
+
+.status-chip.tidak-ditempat,
+.status-chip.libur {
+  background: #f2f2f2;
+  border: 1px solid var(--border);
+  color: var(--muted);
+}
+
+.jam-kerja {
+  margin: 0 0 8px;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.mengajar-list {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 0.82rem;
+  color: var(--text);
+}
+
+.mengajar-list li { margin-bottom: 4px; }
+
+.empty-state {
+  text-align: center;
+  color: var(--muted);
+  padding: 40px 0;
+}
+
+[hidden] { display: none !important; }

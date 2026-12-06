@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ruang Kerja Dosen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">RK</span>
+      <div>
+        <h1>Ruang Kerja Dosen</h1>
+        <p>Cari dosen dan lihat di ruang mana mereka berada hari ini</p>
+      </div>
+    </div>
+    <input id="search" class="search" type="text" placeholder="Cari nama dosen atau program studi..." />
+  </header>
+
+  <nav class="day-tabs" id="dayTabs">
+    <!-- diisi otomatis oleh app.js -->
+  </nav>
+
+  <main id="grid" class="grid">
+    <!-- kartu dosen diisi otomatis oleh app.js -->
+  </main>
+
+  <p id="emptyState" class="empty-state" hidden>Tidak ada dosen yang cocok dengan pencarian.</p>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
